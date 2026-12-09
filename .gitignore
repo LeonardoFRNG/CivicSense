@@ -1,0 +1,40 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Java / Spring Boot
+target/
+*.class
+*.jar
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# Python / PySpark
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+spark-warehouse/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Raw datasets
+data-pipeline/data/raw/
