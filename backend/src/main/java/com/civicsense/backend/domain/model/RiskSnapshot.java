@@ -22,8 +22,8 @@ public record RiskSnapshot(
     public record Zone(String id, String hazardType, double rainfallThreshold,
                        List<Coordinates> boundary, List<Coordinates> watercourse) {}
 
-    public record Factors(double hazard, double physicalVulnerability, double socialVulnerability,
-                          double exposure) {}
+    public record Factors(Double hazard, Double physicalVulnerability, Double socialVulnerability,
+                          Double exposure) {}
 
     public record Contribution(String variable, double impact) {}
 
