@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.082,
+          4.649
+        ]
+      },
+      "properties": {
+        "id_inmueble": "I-001",
+        "id_zona": "Z-01",
+        "barrio": "Barrio Simulado Norte",
+        "tipo_amenaza": "inundacion",
+        "score": 92,
+        "nivel": "critico",
+        "rank": 1,
+        "personas": 5,
+        "menores5": 1,
+        "mayores": 1,
+        "discapacidad": 1,
+        "construccion_nueva": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.08,
+          4.648
+        ]
+      },
+      "properties": {
+        "id_inmueble": "I-002",
+        "id_zona": "Z-01",
+        "barrio": "Barrio Simulado Norte",
+        "tipo_amenaza": "inundacion",
+        "score": 75,
+        "nivel": "alto",
+        "rank": 2,
+        "personas": 3,
+        "menores5": 0,
+        "mayores": 1,
+        "discapacidad": 0,
+        "construccion_nueva": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.091,
+          4.64
+        ]
+      },
+      "properties": {
+        "id_inmueble": "I-003",
+        "id_zona": "Z-02",
+        "barrio": "Barrio Simulado Sur",
+        "tipo_amenaza": "avenida_torrencial",
+        "score": 54,
+        "nivel": "medio",
+        "rank": 3,
+        "personas": 4,
+        "menores5": 1,
+        "mayores": 0,
+        "discapacidad": 0,
+        "construccion_nueva": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.089,
+          4.639
+        ]
+      },
+      "properties": {
+        "id_inmueble": "I-004",
+        "id_zona": "Z-02",
+        "barrio": "Barrio Simulado Sur",
+        "tipo_amenaza": "avenida_torrencial",
+        "score": 21,
+        "nivel": "bajo",
+        "rank": 4,
+        "personas": 2,
+        "menores5": 0,
+        "mayores": 0,
+        "discapacidad": 0,
+        "construccion_nueva": true
+      }
+    }
+  ]
+}

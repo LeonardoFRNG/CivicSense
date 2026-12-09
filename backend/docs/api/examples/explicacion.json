@@ -1,0 +1,26 @@
+{
+  "factores": {
+    "amenaza": 0.95,
+    "vf": 0.87,
+    "vs": 0.9,
+    "exposicion": 0.96
+  },
+  "contribuciones": [
+    {
+      "variable": "amenaza",
+      "aporte": 0.42
+    },
+    {
+      "variable": "vf",
+      "aporte": 0.25
+    },
+    {
+      "variable": "vs",
+      "aporte": 0.15
+    },
+    {
+      "variable": "exposicion",
+      "aporte": 0.1
+    }
+  ]
+}

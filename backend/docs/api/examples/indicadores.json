@@ -1,0 +1,16 @@
+{
+  "total_inmuebles": 4,
+  "total_personas": 14,
+  "por_nivel": {
+    "critico": 1,
+    "alto": 1,
+    "medio": 1,
+    "bajo": 1
+  },
+  "poblacion_critica": {
+    "personas": 5,
+    "menores5": 1,
+    "mayores": 1,
+    "discapacidad": 1
+  }
+}
