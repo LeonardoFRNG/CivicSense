@@ -1,0 +1,138 @@
+{
+  "version": "1.0.0",
+  "formula": "round(100 * sqrt(A * (0.50 * Vf + 0.50 * Vs)) * E, 2)",
+  "pesos_vulnerabilidad": {
+    "fisica": 0.50,
+    "social": 0.50
+  },
+  "niveles": [
+    { "nivel": "CRITICO", "min": 65.0, "max": 100.0, "color_hex": "#DC2626" },
+    { "nivel": "ALTO", "min": 50.0, "max": 64.99, "color_hex": "#EA580C" },
+    { "nivel": "MEDIO", "min": 35.0, "max": 49.99, "color_hex": "#EAB308" },
+    { "nivel": "BAJO", "min": 0.0, "max": 34.99, "color_hex": "#16A34A" }
+  ],
+  "amenaza": {
+    "pesos": {
+      "nivel_amenaza": 0.50,
+      "severidad_sitio": 0.30,
+      "recurrencia_historica_zona": 0.20
+    },
+    "nivel_amenaza": {
+      "alta": 1.00,
+      "media": 0.65,
+      "baja": 0.30
+    },
+    "severidad_sitio": {
+      "inundacion_distancia_cauce_m": [
+        { "max": 30, "score": 1.00 },
+        { "max": 75, "score": 0.75 },
+        { "max": 150, "score": 0.45 },
+        { "max": null, "score": 0.20 }
+      ],
+      "deslizamiento_pendiente_pct": [
+        { "min": 35.0, "score": 1.00 },
+        { "min": 25.0, "score": 0.75 },
+        { "min": 15.0, "score": 0.45 },
+        { "min": null, "score": 0.20 }
+      ],
+      "incendio_distancia_vegetacion_m": [
+        { "max": 50, "score": 1.00 },
+        { "max": 120, "score": 0.70 },
+        { "max": 180, "score": 0.40 },
+        { "max": null, "score": 0.20 }
+      ]
+    },
+    "eventos_zona_divisor": 15.0
+  },
+  "vulnerabilidad_fisica": {
+    "pesos": {
+      "estado_estructural": 0.28,
+      "material_predominante": 0.24,
+      "tipo_ocupacion": 0.16,
+      "eventos_previos": 0.16,
+      "infraestructura_proteccion": 0.16
+    },
+    "estado_estructural": {
+      "Malo": 1.00,
+      "Sin dato": 0.65,
+      "Regular": 0.55,
+      "Bueno": 0.15
+    },
+    "material_predominante": {
+      "Materiales recuperados": 1.00,
+      "Madera": 0.85,
+      "Bahareque": 0.75,
+      "Sin dato": 0.65,
+      "Mixto": 0.50,
+      "Bloque/concreto": 0.20
+    },
+    "tipo_ocupacion": {
+      "Informal": 1.00,
+      "Formal": 0.25
+    },
+    "eventos_previos_divisor": 4.0,
+    "infraestructura": {
+      "alcantarillado_true": 0.20,
+      "alcantarillado_false": 1.00,
+      "muro_contencion_true": 0.15,
+      "muro_contencion_false": 1.00,
+      "deslizamiento_peso_muro": 0.65,
+      "deslizamiento_peso_alcantarillado": 0.35
+    }
+  },
+  "vulnerabilidad_social": {
+    "base_comercial_sin_hogares": 0.20,
+    "pesos": {
+      "poblacion_vulnerable": 0.40,
+      "grupo_sisben": 0.35,
+      "tenencia": 0.15,
+      "brecha_institucional": 0.10
+    },
+    "poblacion_vulnerable": {
+      "discapacidad_gt_0": 0.45,
+      "menores_5_eq_1": 0.22,
+      "menores_5_gte_2": 0.35,
+      "adultos_mayores_eq_1": 0.18,
+      "adultos_mayores_gte_2": 0.30,
+      "tope": 1.00
+    },
+    "grupo_sisben_peor_hogar": {
+      "A": 1.00,
+      "B": 0.75,
+      "Sin encuesta": 0.65,
+      "C": 0.45,
+      "D": 0.20
+    },
+    "tenencia_peor_hogar": {
+      "Posesión sin título": 1.00,
+      "Familiar/cedida": 0.70,
+      "Arriendo": 0.55,
+      "Propia": 0.25
+    },
+    "brecha_institucional": {
+      "sin_visita_tecnica": 0.60,
+      "ningun_hogar_acepta_notificaciones": 0.40
+    }
+  },
+  "exposicion": {
+    "reubicado": 0.00,
+    "comercial_0_personas": 0.50,
+    "tramos_personas": [
+      { "max": 2, "factor": 0.70 },
+      { "max": 4, "factor": 0.80 },
+      { "max": 6, "factor": 0.90 },
+      { "max": 9, "factor": 0.96 },
+      { "max": null, "factor": 1.00 }
+    ]
+  },
+  "simulacion_medidas": {
+    "reubicacion": { "exposicion_override": 0.00 },
+    "mitigacion_obra": { "amenaza_multiplicador": 0.65, "activa_muro_en_deslizamiento": true },
+    "mejoramiento_estructural": {
+      "estado_estructural_target": "Bueno",
+      "material_score_cap": 0.50,
+      "alcantarillado_target": true
+    },
+    "vigilancia_y_comunicacion": { "brecha_institucional_override": 0.00 }
+  }
+}
