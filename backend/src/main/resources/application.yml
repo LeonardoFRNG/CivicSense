@@ -1,0 +1,38 @@
+spring:
+  application:
+    name: backend
+
+civicsense:
+  risk:
+    version: v1.0
+    csv:
+      directorio: "${CIVICSENSE_RISK_CSV_DIR:}"
+    plan:
+      proporcion-criticos-deslizamiento: 0.20
+      distancia-reubicacion-cauce-metros: 30.0
+      reduccion-mitigar: 0.50
+      reduccion-reubicar: 1.0
+      material-mejorado: SOLIDO
+      estado-mejorado: BUENO
+    weights:
+      nivel-amenaza: 0.20
+      distancia-cauce: 0.10
+      pendiente: 0.10
+      material: 0.10
+      estado-estructural: 0.10
+      ocupacion-informal: 0.05
+      poblacion-vulnerable: 0.15
+      grupo-sisben: 0.05
+      personas-expuestas: 0.10
+      eventos-previos: 0.05
+    thresholds:
+      critico: 75.0
+      alto: 50.0
+      medio: 25.0
+  qvac:
+    enabled: false
+    base-url: http://localhost:8085
+    chat-completions-path: /v1/chat/completions
+    model: qvac-local
+    timeout-ms: 3000
+    api-key: ""
