@@ -1,0 +1,117 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.084,
+              4.646
+            ],
+            [
+              -74.078,
+              4.646
+            ],
+            [
+              -74.078,
+              4.651
+            ],
+            [
+              -74.084,
+              4.651
+            ],
+            [
+              -74.084,
+              4.646
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id_zona": "Z-01",
+        "tipo_amenaza": "inundacion",
+        "umbral_lluvia": 40
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -74.083,
+            4.651
+          ],
+          [
+            -74.079,
+            4.646
+          ]
+        ]
+      },
+      "properties": {
+        "id_zona": "Z-01",
+        "tipo_amenaza": "inundacion",
+        "umbral_lluvia": 40
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -74.094,
+              4.637
+            ],
+            [
+              -74.087,
+              4.637
+            ],
+            [
+              -74.087,
+              4.643
+            ],
+            [
+              -74.094,
+              4.643
+            ],
+            [
+              -74.094,
+              4.637
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "id_zona": "Z-02",
+        "tipo_amenaza": "avenida_torrencial",
+        "umbral_lluvia": 55
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -74.093,
+            4.643
+          ],
+          [
+            -74.088,
+            4.637
+          ]
+        ]
+      },
+      "properties": {
+        "id_zona": "Z-02",
+        "tipo_amenaza": "avenida_torrencial",
+        "umbral_lluvia": 55
+      }
+    }
+  ]
+}

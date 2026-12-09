@@ -1,0 +1,50 @@
+[
+  {
+    "id_zona": "Z-01",
+    "medida": "mitigar",
+    "orden": 1,
+    "regla": "Escenario simulado de mitigacion",
+    "inmuebles": 2,
+    "personas": 8,
+    "criticos_antes": 1,
+    "criticos_despues": 0,
+    "personas_antes": 5,
+    "personas_despues": 0
+  },
+  {
+    "id_zona": "Z-01",
+    "medida": "reubicar",
+    "orden": 2,
+    "regla": "Escenario simulado de reubicacion",
+    "inmuebles": 1,
+    "personas": 5,
+    "criticos_antes": 1,
+    "criticos_despues": 0,
+    "personas_antes": 5,
+    "personas_despues": 0
+  },
+  {
+    "id_zona": "Z-02",
+    "medida": "vigilar",
+    "orden": 3,
+    "regla": "Escenario simulado de vigilancia",
+    "inmuebles": 2,
+    "personas": 6,
+    "criticos_antes": 0,
+    "criticos_despues": 0,
+    "personas_antes": 0,
+    "personas_despues": 0
+  },
+  {
+    "id_zona": "Z-02",
+    "medida": "comunicar",
+    "orden": 4,
+    "regla": "Escenario simulado de comunicacion",
+    "inmuebles": 2,
+    "personas": 6,
+    "criticos_antes": 0,
+    "criticos_despues": 0,
+    "personas_antes": 0,
+    "personas_despues": 0
+  }
+]
